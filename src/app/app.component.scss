@@ -916,7 +916,7 @@ h1 { color:#fff; font:600 clamp(43px,6.1vw,82px)/1.06 'Space Grotesk',sans-serif
 
 .journey-card {
   display: grid;
-  grid-template-columns: 110px 1fr;
+  grid-template-columns: 170px 1fr;
   gap: 26px;
   padding: 30px 35px;
   border: 1px solid rgba(255, 255, 255, .1);
@@ -971,4 +971,40 @@ h1 { color:#fff; font:600 clamp(43px,6.1vw,82px)/1.06 'Space Grotesk',sans-serif
   .journey-dot { left: -27px; top: 30px; }
   .journey-card { grid-template-columns: 1fr; gap: 12px; padding: 24px; }
   .journey-year { font-size: 30px; }
+}
+
+
+
+
+
+
+
+
+// Textes plus longs : éviter les débordements
+.availability {
+  max-width: 100%;
+  flex-wrap: wrap;
+  line-height: 1.4;
+}
+
+.hero-socials {
+  flex-wrap: wrap;
+  row-gap: 8px;
+}
+
+.contact-details {
+  flex-wrap: wrap;
+  justify-content: center;
+  row-gap: 8px;
+}
+
+// Année de la timeline sur une seule ligne
+.journey-year {
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .journey-year {
+    font-size: 0.9em;
+  }
 }

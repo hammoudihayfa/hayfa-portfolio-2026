@@ -290,6 +290,23 @@ export class AppComponent {
 
   readonly experiences: Experience[] = [
     {
+      year: '2025–26',
+      company: 'UIM',
+      period: {
+        fr: '25 août 2025 – 15 septembre 2026',
+        en: 'August 25, 2025 – September 15, 2026'
+      },
+      role: {
+        fr: 'Ingénieure Informatique – Développeuse Full Stack',
+        en: 'Software Engineer – Full Stack Developer'
+      },
+      text: {
+        fr: 'Analyse des besoins et conception de solutions informatiques. Développement d’applications web avec Spring Boot et Angular, intégration d’API REST, gestion des bases de données, maintenance et amélioration des fonctionnalités, suivi technique des projets.',
+        en: 'Requirements analysis and design of IT solutions. Development of web applications with Spring Boot and Angular, REST API integration, database management, maintenance and feature improvements, technical follow-up of projects.'
+      },
+      stack: ['Java', 'Spring Boot', 'Angular', 'TypeScript', 'SQL']
+    },
+    {
       year: '2025',
       company: 'OACA',
       period: { fr: 'Janvier – Juillet 2025', en: 'January – July 2025' },
@@ -361,18 +378,20 @@ export class AppComponent {
       navExperience: 'Parcours',
       navContact: 'Contact',
 
-      availability: 'Disponible pour opportunités',
+      availability: 'Disponible en 100 % remote · +1 an d’expérience',
       greeting: 'BONJOUR, MOI C’EST HAYFA',
 
       roleLead: 'Je transforme des',
       roleHighlight: ' idées en',
       roleEnd: ' expériences digitales.',
 
-      intro: 'Ingénieure en informatique spécialisée en génie logiciel. J’aime concevoir des applications utiles, intuitives et bien structurées.',
+      intro: 'Ingénieure en génie logiciel avec plus d’1 an d’expérience en développement full stack (Java, Spring Boot, Angular). J’aime concevoir des applications utiles, intuitives et bien structurées.',
 
       explore: 'Découvrir mes projets',
       contact: 'Me contacter',
       scroll: 'DÉFILER POUR EXPLORER',
+
+      location: 'TUNISIE · REMOTE',
 
       cvLabel: 'Télécharger mon CV',
       cvFile: '/CV-Hayfa-Hammoudi-FR.pdf',
@@ -380,7 +399,7 @@ export class AppComponent {
       aboutEyebrow: 'QUI SUIS-JE ?',
       aboutTitle: 'Un esprit curieux, une passion pour le code.',
 
-      aboutText: 'Diplômée en génie logiciel, je m’intéresse au développement d’applications web, à l’architecture logicielle et aux nouvelles technologies. J’aime apprendre, résoudre des problèmes et transformer les besoins en solutions concrètes.',
+      aboutText: 'Diplômée en génie logiciel, avec plus d’1 an d’expérience en développement full stack, je m’intéresse au développement d’applications web, à l’architecture logicielle et aux nouvelles technologies. Basée en Tunisie, je recherche des postes 100 % remote.',
 
       education: 'Formation',
       degree: 'Diplôme d’ingénieur en informatique',
@@ -401,12 +420,14 @@ export class AppComponent {
 
       experienceEyebrow: 'MON PARCOURS',
       experienceTitle: 'Apprendre en construisant.',
-      experienceIntro: 'Chaque expérience m’a fait construire quelque chose de plus ambitieux : un CRUD sécurisé, une application mobile, une plateforme web, puis une architecture microservices complète.',
+      experienceIntro: 'Chaque expérience m’a fait construire quelque chose de plus ambitieux : un CRUD sécurisé, une application mobile, une plateforme web, une architecture microservices, puis plus d’un an de développement full stack en entreprise.',
 
       contactEyebrow: 'ON EN PARLE ?',
       contactTitle: 'Un projet, une opportunité ?',
 
-      contactText: 'Je suis ouverte aux opportunités en développement logiciel et aux collaborations stimulantes.',
+      contactText: 'Je suis ouverte aux opportunités en développement logiciel, en 100 % remote depuis la Tunisie, et aux collaborations stimulantes.',
+
+      contactLocation: 'TUNISIE · DISPONIBLE EN 100 % REMOTE',
 
       emailMe: 'Envoyer un email',
       mailSubject: 'Prise de contact depuis votre portfolio',
@@ -420,18 +441,20 @@ export class AppComponent {
       navExperience: 'Journey',
       navContact: 'Contact',
 
-      availability: 'Open to opportunities',
+      availability: 'Available for 100% remote work · 1+ year of experience',
       greeting: 'HELLO, I’M HAYFA',
 
       roleLead: 'I turn',
       roleHighlight: ' ideas into',
       roleEnd: ' digital experiences.',
 
-      intro: 'Software engineer specialized in software engineering. I enjoy building useful, intuitive and well-structured applications.',
+      intro: 'Software engineer with over 1 year of experience in full-stack development (Java, Spring Boot, Angular). I enjoy building useful, intuitive and well-structured applications.',
 
       explore: 'Explore my projects',
       contact: 'Get in touch',
       scroll: 'SCROLL TO EXPLORE',
+
+      location: 'TUNISIA · REMOTE',
 
       cvLabel: 'Download my CV',
       cvFile: '/CV-Hayfa-Hammoudi-EN.pdf',
@@ -439,7 +462,7 @@ export class AppComponent {
       aboutEyebrow: 'WHO AM I?',
       aboutTitle: 'A curious mind, passionate about code.',
 
-      aboutText: 'With a degree in software engineering, I am interested in web application development, software architecture and new technologies. I love learning, solving problems and turning needs into practical solutions.',
+      aboutText: 'With a degree in software engineering and over 1 year of experience in full-stack development, I am interested in web application development, software architecture and new technologies. Based in Tunisia, I am looking for 100% remote positions.',
 
       education: 'Education',
       degree: 'Engineering Degree in Computer Science',
@@ -460,12 +483,14 @@ export class AppComponent {
 
       experienceEyebrow: 'MY JOURNEY',
       experienceTitle: 'Learning by building.',
-      experienceIntro: 'Each experience made me build something more ambitious: a secure CRUD, a mobile app, a web platform, then a full microservices architecture.',
+      experienceIntro: 'Each experience made me build something more ambitious: a secure CRUD, a mobile app, a web platform, a microservices architecture, then over a year of professional full-stack development.',
 
       contactEyebrow: 'LET’S TALK',
       contactTitle: 'Have a project or opportunity?',
 
-      contactText: 'I am open to software development opportunities and exciting collaborations.',
+      contactText: 'I am open to software development opportunities, 100% remote from Tunisia, and exciting collaborations.',
+
+      contactLocation: 'TUNISIA · AVAILABLE FOR 100% REMOTE',
 
       emailMe: 'Send an email',
       mailSubject: 'Contact from your portfolio',
